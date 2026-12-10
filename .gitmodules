@@ -100,3 +100,6 @@
 [submodule "kmods/kmod-sata-3g"]
 	path = kmods/kmod-sata-3g
 	url = https://github.com/xptsp/openwrt-kmod-sata-3g
+[submodule "packages/bootsplash"]
+	path = packages/bootsplash
+	url = https://github.com/xptsp/openwrt-bootsplash
