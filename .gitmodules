@@ -106,3 +106,6 @@
 [submodule "pi4"]
 	path = pi4
 	url = https://github.com/xptsp/openwrt-pi4
+[submodule "packages/early-sysupgrade"]
+	path = packages/early-sysupgrade
+	url = https://github.com/xptsp/openwrt-early-sysupgrade
