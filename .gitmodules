@@ -103,3 +103,6 @@
 [submodule "kmods/kmod-rtl88x2bu"]
 	path = kmods/kmod-rtl88x2bu
 	url = https://github.com/xptsp/openwrt-rtl88x2bu
+[submodule "pi4"]
+	path = pi4
+	url = https://github.com/xptsp/openwrt-pi4
